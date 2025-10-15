@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WS StoreLocatore Demo</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+  <link rel="stylesheet" href="../assets/css/storelocatore.css">
+  <style> body { margin: 20px; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; } </style>
+  <script>
+    window.WS_STORELOCATOR = {
+      restUrl: './demo-stores.json',
+      cluster: true,
+      defaultIcon: '',
+      atts: { height: '600px', zoom: 5, center: '24.8607,67.0011' },
+      gmapKey: ''
+    };
+  </script>
+</head>
+<body>
+  <h2>WS StoreLocatore Demo</h2>
+  <div class="ws-store-map-wrapper">
+    <div class="ws-store-controls" style="margin-bottom:10px;display:flex;gap:8px;align-items:center;">
+      <input type="text" id="ws-store-search" placeholder="Enter a location or search stores" style="flex:1;padding:8px;">
+      <button type="button" id="ws-store-geolocate" class="button">Locate Me</button>
+    </div>
+    <div class="ws-store-layout">
+      <div class="ws-store-sidebar">
+        <div id="ws-store-list"></div>
+      </div>
+      <div class="ws-store-map">
+        <div id="ws-store-map" style="height:600px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="../assets/js/storelocatore.js"></script>
+</body>
+</html>

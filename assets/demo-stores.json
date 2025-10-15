@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Downtown Store",
+    "address": "123 Main St, City",
+    "phone": "123-456-7890",
+    "website": "https://example.com",
+    "lat": 24.8607,
+    "lng": 67.0011,
+    "services": ["Delivery","Curbside"],
+    "hours": {"Mon":"09:00-18:00"},
+    "icon_id": 0,
+    "icon_url": "",
+    "permalink": "#"
+  },
+  {
+    "id": 2,
+    "title": "Airport Outlet",
+    "address": "Airport Road",
+    "phone": "987-654-3210",
+    "website": "https://example.com/airport",
+    "lat": 24.9200,
+    "lng": 67.1400,
+    "services": ["Pickup"],
+    "hours": {"Tue":"10:00-19:00"},
+    "icon_id": 0,
+    "icon_url": "",
+    "permalink": "#"
+  },
+  {
+    "id": 3,
+    "title": "Beach Kiosk",
+    "address": "Seaside Blvd",
+    "phone": "555-222-1111",
+    "website": "https://example.com/beach",
+    "lat": 25.0500,
+    "lng": 66.9800,
+    "services": ["Snacks","Drinks"],
+    "hours": {"Wed":"08:00-20:00"},
+    "icon_id": 0,
+    "icon_url": "",
+    "permalink": "#"
+  }
+]
